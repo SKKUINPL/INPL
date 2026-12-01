@@ -244,7 +244,26 @@ nav a.active{ background:rgba(255,255,255,.12); border-color:transparent; }
 
 .welcome-alert a{color: #1d4ed8;  text-decoration: none;}
 .welcome-alert a:hover{text-decoration: underline;}
+#welcome .recruitment-highlight {
+  margin-bottom: 14px;
+  padding: 10px 14px;
+  border-left: 4px solid #3b82f6;
+  border-radius: 6px;
+  background: rgba(59, 130, 246, 0.12);
+}
 
+#welcome .recruitment-highlight strong {
+  display: block;
+  font-size: 1.25rem;
+  font-weight: 800;
+  line-height: 1.4;
+}
+
+#welcome .recruitment-highlight span {
+  display: block;
+  margin-top: 4px;
+  font-size: 0.9rem;
+}
 #professor .prof-photo-only{background: transparent; border: none; padding: 0;}
 
 #professor .profile-grid{grid-template-columns: 1fr 360px;}
@@ -695,6 +714,13 @@ header nav a{ color:#fff !important; }
 
     <!-- 아래: 모집 안내(두 칸 전체) -->
     <div class="alert welcome-alert">
+      <div class="alert welcome-alert">
+  <div class="recruitment-highlight">
+    <strong>2027년 상반기 입학 대학원생 2명 모집</strong>
+    <span>Now recruiting two graduate students for Spring 2027 admission</span>
+  </div>
+
+  <!-- 이 아래에 기존 <p>인간의 삶의 질을… 문단이 이어집니다. -->
       <p>인간의 삶의 질을 향상시키는 연구에 열정을 갖고, 함께 큰 꿈을 향해 나아가고자 하는 대학원생, 박사후연구원, 그리고 학부생들을 모집하고 있습니다.<br>바이오메디컬, 전기전자컴퓨터공학, 신경과학, 혹은 관련 학사학위를 갖고 있거나 연구경험이 있는 분들을 환영합니다.<br>관심이 있는 학생분들께서는 박한규 교수에게 CV를 첨부하여 이메일로 연락주시기 바랍니다.<br>
       INPL welcomes undergraduate students, graduate students, and postdoctoral researchers who have a real passion to improve the quality of human life, and are ready for the rough journey to achieve the goal.<br>Both electrical/biomedical engineering background and neuroscience background are welcome.<br>Please send your CV to Dr. Hangue Park if you are interested to join.<br>
       <span class="small-muted">E-mail: <a href="mailto:hangue.park@skku.edu">hangue.park@skku.edu</a></span></p>
